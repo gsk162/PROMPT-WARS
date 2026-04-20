@@ -1,1 +1,1 @@
-# PROMPT-WARS
+# prompt-wars
